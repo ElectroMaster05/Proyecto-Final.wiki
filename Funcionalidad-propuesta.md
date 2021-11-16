@@ -7,4 +7,3 @@
 ## Configuracion
 ### En la configuracion se encuentran dos opciones Añadir libro y crear coleccion
 ![](https://github.com/ElectroMaster05/Proyecto-Final/blob/main/wiki_images/conf%20libro%201.png)
-![](https://github.com/ElectroMaster05/Proyecto-Final/blob/main/wiki_images/conf%20libro.png)
