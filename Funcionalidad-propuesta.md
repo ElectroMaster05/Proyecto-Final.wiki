@@ -13,3 +13,6 @@
 ### La segunda parte es para añdir un autor, solo se tiene aue ingresar su nombre y dar click en subir Autor.
 
 ## Crear coleccion
+![](https://github.com/ElectroMaster05/Proyecto-Final/blob/main/wiki_images/coleccionformar.png)
+### Tambien consta de dos opciones, la primera es para crear una nueva coleccion, solo requiere el nombre de la misma.
+### En la segunda parte se añade el libro a la coleccion deseada, solo se ingresa el nombre del libro y la coleccion de las que se muestran en la lista desplegable.
