@@ -5,3 +5,6 @@
 
 # Prueba de validacion
 ### Si el parametro booleano es true quiere decir que el usuario ya esta registrado, si es falso quiere decir que no y se procede a crear su cuenta
+
+# Prueba de registro de usuario
+### Si el id ingresado es 1 se crea una cuenta de administrador, si es 2 se crea una cuenta de usuario final
