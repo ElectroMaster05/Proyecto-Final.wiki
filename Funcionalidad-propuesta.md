@@ -7,4 +7,6 @@
 ## Configuracion
 ### En la configuracion se encuentran dos opciones Añadir libro y crear coleccion
 ![](https://github.com/ElectroMaster05/Proyecto-Final/blob/main/wiki_images/config.png)
+## Añadir libro
 ![](https://github.com/ElectroMaster05/Proyecto-Final/blob/main/wiki_images/conf%20libro%201.png)
+### Consta de dos partes en la primera se puede añadir un libro seleccionando un autor y categoría de los disponibles en la base de datos, seleccionar el archivo y su portada(ambos se deben encontrar en sus respectivas carpetas) y por ultimo ingresar el nombre del libro.
