@@ -8,3 +8,6 @@
 
 # Prueba de registro de usuario
 ### Si el id ingresado es 1 se crea una cuenta de administrador, si es 2 se crea una cuenta de usuario final
+
+# Prueba de conexion
+### En esta prueba se validan los parametros se usaran para la conexion, en este caso el nombre de usuario y el nombre de la base de datos, si uno de estos parametros esta mal no se realizara la conexion
